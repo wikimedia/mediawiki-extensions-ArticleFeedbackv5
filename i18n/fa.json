@@ -89,7 +89,7 @@
 	"articlefeedbackv5-protection-level-error": "سطح محافظت صفحه بازخورد مقاله نمی‌تواند بالاتر از سطح محافظت ویرایش باشد.",
 	"protect-level-aft-reader": "فعال‌سازی برای همهٔ کاربران",
 	"protect-level-aft-member": "تنها برای کاربران وارد شده با حساب کاربری فعال شود",
-	"protect-level-aft-editor": "تنها برای کاربرانی که بصورت خودکار تأیید شده‌اند فعال شود",
+	"protect-level-aft-editor": "تنها برای کاربرانی که به‌طور خودکار تأیید شده‌اند فعال شود",
 	"protect-level-aft-administrator": "تنها برای مدیران فعال شود",
 	"protect-level-aft-noone": "برای تمامی کاربران غیرفعال شود",
 	"articlefeedbackv5-protection-title": "تغییر دید ابزار بازخورد مقاله در «[[$1]]»",
